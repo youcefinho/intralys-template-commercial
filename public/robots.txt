@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# SWAP: Remplacer l'URL du sitemap
+Sitemap: https://NOM-CLIENT.intralysqc.workers.dev/sitemap.xml

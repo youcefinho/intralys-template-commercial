@@ -1,0 +1,26 @@
+{
+  "_comment_SWAP": "Modifier name, short_name et description pour chaque nouveau client",
+  "name": "NOM DU COURTIER · Courtier hypothécaire commercial",
+  "short_name": "NOM DU COURTIER",
+  "description": "Courtier hypothécaire commercial — Financement sur mesure pour vos projets.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111111",
+  "theme_color": "#d4af37",
+  "lang": "fr-CA",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
